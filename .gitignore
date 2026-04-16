@@ -1,0 +1,8 @@
+Flickr8k/
+checkpoints/
+Generated_audio/
+*.mp3
+*.pt
+*.pth
+*.zip
+.ipynb_checkpoints/
